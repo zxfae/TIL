@@ -1,7 +1,7 @@
 # TIL — Today I Learned
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
-![Notes](https://img.shields.io/badge/notes-1-blue)
+![Notes](https://img.shields.io/badge/notes-2-blue)
 
 Short notes on things I learn, mostly at the crossroads of
 **game theory** · **cryptography** · **blockchain protocols**.
@@ -15,6 +15,7 @@ Learning by building and breaking my own projects, one note at a time.
 | Note | Concepts | Date |
 |---|---|---|
 | [Reputation systems and whitewashing](game-theory/reputation-whitewashing.md) | best response · equilibrium · participation constraint | 2026-11-10 |
+| [Why the most rational player loses](game-theory/why-the-most-rational-player-loses.md) | Nash equilibrium · level-k reasoning · iterated elimination · dominant strategy | 2026-11-13 |
 
 ---
 
