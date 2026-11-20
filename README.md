@@ -4,7 +4,7 @@
 ![Notes](https://img.shields.io/badge/notes-4-blue)
 
 Short notes on things I learn, mostly at the crossroads of
-**game theory** · **cryptography** · **blockchain protocols**.
+**game theory** · **cryptography** · **blockchain protocols** · **pricing & business**.
 
 Learning by building and breaking my own projects, one note at a time.
 
