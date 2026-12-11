@@ -19,6 +19,7 @@ Learning by building and breaking my own projects, one note at a time.
 | [The other player is the weather](game-theory/the-other-player-is-the-weather.md) | payoff matrix · dominant strategy · prisoner's dilemma | 2026-11-16 |
 | [Why freelancers race to the bottom](game-theory/why-freelancers-race-to-the-bottom.md) | prisoner's dilemma · Nash equilibrium · cheap talk · pricing | 2026-11-20 |
 | [I put two AI agents in a price war](game-theory/i-put-two-ai-agents-in-a-price-war.md) | Nash equilibrium · repeated game · cheap talk · experiment | 2026-11-22 |
+| [Guard the side where you are weakest](game-theory/guard-the-side-where-you-are-weakest.md) | mixed strategy · expected payoff · indifference · zero-sum | 2026-12-11 |
 
 ---
 
